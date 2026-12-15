@@ -74,7 +74,7 @@ export default function Contact() {
                       Studio Address
                     </h3>
                     <p className="mt-1 text-sm leading-relaxed text-[#78817B]">
-                      Lumora Dental Studio, Wellness Avenue, Coimbatore, Tamil
+                      LEO Dental, Wellness Avenue, Coimbatore, Tamil
                       Nadu, India — Demonstration Address.
                     </p>
                   </div>

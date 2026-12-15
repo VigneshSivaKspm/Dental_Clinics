@@ -1,8 +1,8 @@
 {
-  "name": "lumora-dental-studio",
+  "name": "leo-dental",
   "private": true,
   "version": "1.0.0",
-  "description": "Lumora Dental Studio — Frontend-only demonstration website for a premium modern dental clinic.",
+  "description": "LEO Dental — Frontend-only demonstration website for a premium modern dental clinic.",
   "type": "module",
   "scripts": {
     "dev": "vite",

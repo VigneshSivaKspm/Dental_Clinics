@@ -74,7 +74,7 @@ export default function Header() {
       <div className="lumora-container flex h-20 items-center justify-between gap-4">
         <a
           href="#home"
-          aria-label="Lumora Dental Studio Home"
+          aria-label="LEO Dental Home"
           className="rounded-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#23483D]"
         >
           <Logo />

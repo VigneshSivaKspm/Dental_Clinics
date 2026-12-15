@@ -29,7 +29,7 @@ export default function About() {
                 <SmartImage
                   src="/images/about-interior.jpg"
                   alt="Modern, serene dental clinic interior with warm natural surfaces"
-                  fallbackLabel="Lumora Clinic Interior"
+                  fallbackLabel="LEO Clinic Interior"
                   className="h-full w-full object-cover object-center"
                 />
               </div>
@@ -51,14 +51,14 @@ export default function About() {
           {/* Right Editorial Content (~45% -> 6 cols) */}
           <div data-aos="fade-left" className="relative lg:col-span-6">
             <div className="border-l-2 border-[#23483D] pl-6 md:pl-8">
-              <span className="section-eyebrow">ABOUT LUMORA</span>
+              <span className="section-eyebrow">ABOUT LEO</span>
 
               <h2 className="mt-3 font-heading font-semibold text-[#29332F]">
                 More Than Dentistry. A Better Experience.
               </h2>
 
               <p className="mt-4 text-base leading-relaxed text-[#78817B] md:text-[17px]">
-                At Lumora Dental Studio, we believe every smile deserves
+                At LEO Dental, we believe every smile deserves
                 thoughtful attention. Our approach combines modern dental
                 concepts, personalised care and a welcoming environment to make
                 oral healthcare feel more comfortable and approachable.

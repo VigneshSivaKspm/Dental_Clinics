@@ -32,7 +32,7 @@ export default function CTA() {
           <div className="relative z-10 grid grid-cols-1 items-center gap-10 lg:grid-cols-12">
             <div className="lg:col-span-7">
               <span className="section-eyebrow text-[#91AFA0]">
-                LUMORA DENTAL STUDIO
+                LEO DENTAL
               </span>
               <h2 className="mt-3 font-heading font-semibold text-white">
                 Your Best Smile Begins with Thoughtful Care.
@@ -51,7 +51,7 @@ export default function CTA() {
                   variant="outline-light"
                   className="w-full sm:w-auto"
                 >
-                  Contact Lumora
+                  Contact LEO
                 </Button>
               </div>
             </div>

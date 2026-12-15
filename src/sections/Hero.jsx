@@ -58,8 +58,8 @@ export default function Hero() {
               </h1>
 
               <p className="mt-6 max-w-xl text-base leading-relaxed text-[#78817B] md:text-[17.5px]">
-                Discover a more thoughtful dental experience at Lumora Dental
-                Studio. From preventive check-ups to advanced smile-enhancing
+                Discover a more thoughtful dental experience at LEO Dental.
+                From preventive check-ups to advanced smile-enhancing
                 treatments, we combine modern dentistry with personalised care
                 to help you feel confident about every smile.
               </p>
@@ -137,7 +137,7 @@ export default function Hero() {
                   src="/images/hero-smile.jpg"
                   alt="Natural smiling adult in a calm, sunlit modern dental studio environment"
                   loading="eager"
-                  fallbackLabel="Lumora Patient Smile"
+                  fallbackLabel="LEO Patient Smile"
                   className="h-full w-full object-cover object-top"
                 />
               </div>

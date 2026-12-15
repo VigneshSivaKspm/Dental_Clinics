@@ -42,7 +42,7 @@ export default function Gallery() {
         <div className="flex flex-col justify-between gap-6 md:flex-row md:items-end">
           <SectionHeading
             eyebrow="SMILE INSPIRATION"
-            title="An Inside Look at the Lumora Experience."
+            title="An Inside Look at the LEO Experience."
             description="A curated visual gallery illustrating welcoming clinical spaces, patient consultations and calm care environments."
             aos="fade-up"
           />

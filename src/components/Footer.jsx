@@ -137,7 +137,7 @@ export default function Footer() {
         {/* Disclaimer */}
         <div className="mt-12 rounded-[12px] border border-white/15 bg-white/5 p-4 text-xs leading-relaxed text-[#E4EEE8]/85">
           <strong className="font-semibold text-white">DEMONSTRATION WEBSITE:</strong>{' '}
-          Lumora Dental Studio is a fictional dental clinic brand created for
+          LEO Dental is a fictional dental clinic brand created for
           website design and portfolio presentation. All dentist profiles,
           testimonials, contact information, service claims, statistics and
           business details are illustrative and must not be interpreted as
@@ -147,7 +147,7 @@ export default function Footer() {
         {/* Footer Bottom */}
         <div className="mt-8 flex flex-col items-center justify-between gap-4 border-t border-white/15 pt-8 text-xs text-[#91AFA0] sm:flex-row">
           <div className="flex flex-wrap items-center justify-center gap-x-6 gap-y-2 sm:justify-start">
-            <span>Copyright &copy; 2026 Lumora Dental Studio.</span>
+            <span>Copyright &copy; 2026 LEO Dental.</span>
             <a href="#contact" className="transition-colors hover:text-white">
               Privacy Policy (Placeholder)
             </a>

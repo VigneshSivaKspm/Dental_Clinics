@@ -5,7 +5,7 @@ export default function SmartImage({
   alt,
   className = '',
   loading = 'lazy',
-  fallbackLabel = 'Lumora Dental Studio',
+  fallbackLabel = 'LEO Dental',
 }) {
   const [hasError, setHasError] = useState(false);
 

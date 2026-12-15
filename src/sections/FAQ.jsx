@@ -18,7 +18,7 @@ export default function FAQ() {
             <SectionHeading
               eyebrow="NEED TO KNOW"
               title="Your Dental Questions, Answered."
-              description="Clear, patient-friendly answers to common questions about the Lumora Dental Studio website concept and general dental care themes."
+              description="Clear, patient-friendly answers to common questions about the LEO Dental website concept and general dental care themes."
               aos="fade-up"
             />
           </div>

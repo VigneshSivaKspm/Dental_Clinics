@@ -1,9 +1,9 @@
 export const faqs = [
   {
     id: 'faq-1',
-    question: 'What dental services are represented at Lumora?',
+    question: 'What dental services are represented at LEO Dental?',
     answer:
-      'The Lumora Dental Studio concept showcases general dentistry, preventive care, cosmetic dentistry, teeth whitening, orthodontics, dental implants, root canal treatment, paediatric dentistry and restorative dental services.',
+      'The LEO Dental concept showcases general dentistry, preventive care, cosmetic dentistry, teeth whitening, orthodontics, dental implants, root canal treatment, paediatric dentistry and restorative dental services.',
   },
   {
     id: 'faq-2',

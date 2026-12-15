@@ -51,7 +51,7 @@ export default function WhyChooseUs() {
           {/* Right: Heading + 4 vertically arranged features */}
           <div className="lg:col-span-7">
             <SectionHeading
-              eyebrow="THE LUMORA DIFFERENCE"
+              eyebrow="THE LEO DIFFERENCE"
               title="A Dental Experience Designed Around You."
               description="Visiting a dentist should feel informed, comfortable and reassuring. Our concept focuses on making every stage of the dental care experience more approachable."
               theme="dark"
